@@ -1,0 +1,1 @@
+/home/fritz/Downloads/RustParentFolder/rust_practiec_5/add/target/debug/adder: /home/fritz/Downloads/RustParentFolder/rust_practiec_5/add/add_one/src/lib.rs /home/fritz/Downloads/RustParentFolder/rust_practiec_5/add/adder/src/main.rs
